@@ -18,6 +18,17 @@ A responsive, single-page storefront website for **Shri Ashirvaad**, A.T. Road, 
 - Address: Mahan Market, A.T. Road, Near Railway Station, Tinsukia
 - With regards: Sunil Agarwal & Nitin Beria
 
+## Search and AI discoverability
+
+- `favicon.svg` provides the custom browser icon.
+- The page includes a descriptive title, meta description, canonical URL and social sharing metadata.
+- Schema.org `ClothingStore` structured data describes the business and its published contact and location details.
+- `robots.txt` provides crawler access guidance.
+- `sitemap.xml` lists the canonical home page.
+- `llms.txt` provides a concise, factual business summary for AI-assisted discovery.
+
+These technical elements help crawlers interpret the site. They do not guarantee indexing, rankings, AI citations or rich search results.
+
 ## Run locally
 
 Open `index.html` in a browser, or run a local static server:
@@ -38,7 +49,7 @@ For GitHub Pages:
 3. Select the `main` branch and `/ (root)`.
 4. Save and wait for GitHub Pages to publish the site.
 
-The repository is currently private. Check the Pages availability and plan restrictions for private repositories, or make the repository public if you want public GitHub Pages on a plan that requires it.
+The repository is public. The site is a static website and can be deployed directly from the repository.
 
 ## Form behaviour
 
