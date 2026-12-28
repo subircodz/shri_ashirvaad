@@ -43,7 +43,7 @@
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+91-88110-61679",
-      "contactType": "customer enquiries",
+      "contactType": "customer enquiries"
     }
   }
   </script>
@@ -82,7 +82,96 @@
     .about-art img{width:100%;height:100%;min-height:390px;display:block;object-fit:cover}
     .copyright strong a{color:#f0d08b;text-decoration:underline;text-decoration-color:#f0d08b66;text-underline-offset:3px}
     .copyright strong a:hover{color:#fff2c8}
-\n  </style>
+\n
+    /* Mobile-first refinements */
+    html,body{width:100%;max-width:100%;overflow-x:hidden}
+    img{max-width:100%}
+    .wrap{width:min(1160px,calc(100% - 40px))}
+    .hero-art{min-width:0}
+    .art-frame{max-width:100%}
+    .collection-card{min-width:0}
+    .collection-art img{object-fit:cover}
+    .field input,.field select,.field textarea{min-width:0}
+    .btn,.nav-cta,.menu-btn,.tab{min-height:44px}
+    .wa-float{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:54px;height:54px}
+    @media(max-width:700px){
+      .wrap{width:calc(100% - 32px);max-width:560px}
+      .topline{font-size:10px;letter-spacing:.045em;padding:8px 12px}
+      .nav{height:66px;gap:10px}
+      .brand{gap:9px}
+      .brand-mark{width:39px;height:39px;font-size:19px;flex:0 0 39px}
+      .brand-name{font-size:17px}
+      .brand-sub{font-size:9px;letter-spacing:.12em}
+      .menu-btn{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:21px}
+      .navlinks{top:66px;padding:18px 20px 22px;box-shadow:0 14px 22px #2d10121a}
+      .navlinks a{display:block;width:100%;padding:5px 0;font-size:15px}
+      .hero{padding:48px 0 42px}
+      .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+      .hero h1{font-size:clamp(42px,12vw,54px);line-height:1.03;margin:17px 0}
+      .hero-copy{font-size:14px;line-height:1.7;margin-bottom:22px}
+      .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;max-width:340px}
+      .hero-actions .btn{width:100%;min-height:48px}
+      .hero-note{margin-top:18px;font-size:11px}
+      .hero-art{min-height:0;padding:5px 12px 8px}
+      .art-frame{width:min(100%,330px);aspect-ratio:1.15/1;padding:8px;transform:none;margin:auto}
+      .art-inner{padding:16px}
+      .art-inner strong{font-size:clamp(26px,8vw,34px)}
+      .art-symbol{font-size:52px}
+      .photo-caption{padding:24px 14px 17px}
+      .photo-caption strong{font-size:26px}
+      .trust-grid{grid-template-columns:1fr;gap:0;padding:12px 0}
+      .trust-item{justify-content:flex-start;padding:10px 2px;font-size:12px}
+      .trust-item:not(:last-child){padding-bottom:10px}
+      section{padding:52px 0}
+      .section-head{margin-bottom:27px}
+      .section-head h2{font-size:clamp(29px,8vw,37px)}
+      .section-head p{font-size:13px;line-height:1.65}
+      .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .collection-card{padding:8px}
+      .collection-art{height:auto;aspect-ratio:4/4.7}
+      .collection-info{padding:12px 4px 7px}
+      .collection-info h3{font-size:17px;line-height:1.2}
+      .collection-info p{font-size:11px;line-height:1.5}
+      .about-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:25px}
+      .about-art{min-height:0;aspect-ratio:4/3}
+      .about-art img{min-height:0;height:100%;object-fit:cover}
+      .about-copy h2{font-size:clamp(32px,9vw,39px)}
+      .about-copy p{font-size:13px;line-height:1.75}
+      .about-points{gap:12px}
+      .point{font-size:12px}
+      .contact-panel{padding:26px 22px}
+      .contact-panel h3{font-size:27px}
+      .form-panel{padding:20px 15px}
+      .form-tabs{gap:7px}
+      .tab{flex:1;padding:9px 8px;font-size:11px;white-space:normal}
+      .form-title{font-size:25px}
+      .fields{grid-template-columns:minmax(0,1fr);gap:13px}
+      .field.full{grid-column:auto}
+      .field input,.field select,.field textarea{font-size:16px;padding:12px}
+      .form-submit{min-height:48px}
+      .footer-main{align-items:flex-start;gap:18px}
+      .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}
+      .copyright{font-size:10px;overflow-wrap:anywhere}
+      .wa-float{width:52px;height:52px}
+    }
+    @media(max-width:380px){
+      .wrap{width:calc(100% - 26px)}
+      .collection-grid{gap:8px}
+      .collection-card{padding:6px}
+      .collection-info h3{font-size:16px}
+      .hero h1{font-size:42px}
+      .brand-name{font-size:16px}
+      .brand-sub{font-size:8px}
+      .about-points{grid-template-columns:1fr 1fr}
+      .contact-panel{padding:23px 18px}
+      .form-panel{padding:18px 12px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .collection-card:hover{transform:none}
+      .collection-art img{transition:none}
+    }
+
+  </style>
 </head>
 <body>
   <div class="topline">A thoughtful collection of ethnic wear & everyday elegance</div>
