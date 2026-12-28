@@ -58,3 +58,7 @@ The forms do not silently submit data to a server. They validate the required fi
 ## Credits
 
 Website developed by **Subir Sutradhar**.
+
+## Photography
+
+The website uses original AI-generated editorial images to fill the textile and boutique image areas. They are illustrative visuals, not photographs of the store's actual inventory. Replace them with the store's own product photographs when available.
