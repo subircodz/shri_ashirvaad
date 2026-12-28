@@ -25,7 +25,23 @@
     @media(max-width:900px){.hero-grid{gap:30px}.collection-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contact-grid{grid-template-columns:1fr 1.2fr}.navlinks{gap:16px}}
     @media(max-width:700px){.wrap{width:min(100% - 30px,560px)}.nav{height:68px}.brand-name{font-size:18px}.nav-cta{display:none}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.navlinks.open{display:flex}.hero{padding:64px 0 58px}.hero-grid{grid-template-columns:1fr;gap:24px}.hero h1{font-size:51px}.hero-art{min-height:300px}.art-frame{width:270px}.art-inner strong{font-size:31px}.art-symbol{font-size:60px}.trust-grid{grid-template-columns:1fr;gap:13px;padding:17px 0}.trust-item{justify-content:flex-start}.trust-item:not(:last-child){padding-bottom:12px;border-bottom:1px solid var(--line)}section{padding:65px 0}.collection-grid{gap:12px}.collection-art{height:170px}.collection-info h3{font-size:18px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-art{min-height:300px}.about-art-inner{min-height:256px}.about-copy h2{font-size:36px}.form-panel{padding:22px 17px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-main,.copyright{flex-direction:column;align-items:flex-start}.footer-links{flex-wrap:wrap}.copyright{gap:7px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.fade-up{opacity:1;transform:none}}
-  </style>
+  
+    /* Real product photography replaces the temporary decorative placeholders. */
+    .art-inner.hero-photo{position:relative;display:block;overflow:hidden;padding:0;background:#421018}
+    .hero-photo>img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.72) saturate(1.08)}
+    .photo-caption{position:absolute;inset:auto 0 0;padding:30px 18px 25px;color:#fff8e8;background:linear-gradient(transparent,#2d0b11df);display:flex;flex-direction:column;align-items:center}
+    .photo-caption small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#f3d18a}
+    .photo-caption strong{font:600 32px/1.08 "Playfair Display",serif;margin:9px 0}
+    .photo-caption span{font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+    .collection-art{padding:0;background:#f0e3d1}
+    .collection-art:before{display:none}
+    .collection-art img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .45s}
+    .collection-card:hover .collection-art img{transform:scale(1.045)}
+    .about-art{padding:0;overflow:hidden}
+    .about-art img{width:100%;height:100%;min-height:390px;display:block;object-fit:cover}
+    .copyright strong a{color:#f0d08b;text-decoration:underline;text-decoration-color:#f0d08b66;text-underline-offset:3px}
+    .copyright strong a:hover{color:#fff2c8}
+\n  </style>
 </head>
 <body>
   <div class="topline">A thoughtful collection of ethnic wear & everyday elegance</div>
@@ -55,7 +71,7 @@
         </div>
         <div class="hero-art fade-up" aria-label="Decorative ethnic textile-inspired artwork">
           <span class="art-ornament orn1">✦</span><span class="art-ornament orn2">✧</span>
-          <div class="art-frame"><div class="art-inner"><div class="art-symbol">❋</div><small>Shri Ashirvaad</small><strong>Style with<br>Tradition</strong><span>Ethnic wear · Home essentials</span></div></div>
+          <div class="art-frame"><div class="art-inner hero-photo"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85" alt="Traditional Indian saree fabric and ethnic styling" loading="eager"><div class="photo-caption"><small>Shri Ashirvaad</small><strong>Style with Tradition</strong><span>Ethnic wear · Home essentials</span></div></div></div>
         </div>
       </div>
     </section>
@@ -70,17 +86,17 @@
       <div class="wrap">
         <div class="section-head fade-up"><span class="kicker">Discover the collection</span><h2>Something for every occasion</h2><p>Explore our featured categories. Contact us to ask about designs, availability and details.</p></div>
         <div class="collection-grid">
-          <article class="collection-card fade-up"><div class="collection-art"><span>✿</span></div><div class="collection-info"><h3>Sarees</h3><p>Classic drapes and graceful styles.</p></div></article>
-          <article class="collection-card fade-up"><div class="collection-art"><span>❀</span></div><div class="collection-info"><h3>Salwar Suits</h3><p>Comfort and style for every day.</p></div></article>
-          <article class="collection-card fade-up"><div class="collection-art"><span>❖</span></div><div class="collection-info"><h3>Bed Sheets</h3><p>Bring a fresh touch to your home.</p></div></article>
-          <article class="collection-card fade-up"><div class="collection-art"><span>✧</span></div><div class="collection-info"><h3>More to Explore</h3><p>Ask us about other available items.</p></div></article>
+          <article class="collection-card fade-up"><div class="collection-art"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=85" alt="Traditional saree collection" loading="lazy"></div><div class="collection-info"><h3>Sarees</h3><p>Classic drapes and graceful styles.</p></div></article>
+          <article class="collection-card fade-up"><div class="collection-art"><img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=700&q=85" alt="Elegant Indian ethnic outfit" loading="lazy"></div><div class="collection-info"><h3>Salwar Suits</h3><p>Comfort and style for every day.</p></div></article>
+          <article class="collection-card fade-up"><div class="collection-art"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=85" alt="Comfortable neatly styled bedding" loading="lazy"></div><div class="collection-info"><h3>Bed Sheets</h3><p>Bring a fresh touch to your home.</p></div></article>
+          <article class="collection-card fade-up"><div class="collection-art"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=85" alt="Warm and elegant home interior" loading="lazy"></div><div class="collection-info"><h3>More to Explore</h3><p>Ask us about other available items.</p></div></article>
         </div>
       </div>
     </section>
 
     <section class="about" id="about">
       <div class="wrap about-grid">
-        <div class="about-art fade-up"><div class="about-art-inner"><div class="ornamental">❋</div><small>Shri Ashirvaad · A.T. Road</small><strong>Made for your<br>everyday moments</strong><div class="ornamental">✧</div></div></div>
+        <div class="about-art fade-up"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=1000&q=85" alt="Colorful folded textiles and fabrics" loading="lazy"></div>
         <div class="about-copy fade-up"><span class="kicker">A warm welcome</span><h2>Find pieces that feel like you.</h2><p>At Shri Ashirvaad, we bring together ethnic wear and home essentials in one convenient place. Whether you are looking for a saree, a salwar suit or a bed sheet, get in touch with us for product details and assistance.</p><p>Visit us at Mahan Market on A.T. Road, near Tinsukia Railway Station.</p><div class="about-points"><div class="point"><b>✦</b> Sarees</div><div class="point"><b>✦</b> Salwar suits</div><div class="point"><b>✦</b> Bed sheets</div><div class="point"><b>✦</b> Personal enquiries</div></div><div style="margin-top:28px"><a class="btn" href="#contact">Talk to us <span>→</span></a></div></div>
       </div>
     </section>
@@ -128,7 +144,7 @@
   <footer>
     <div class="wrap">
       <div class="footer-main"><div><div class="footer-brand">Shri Ashirvaad</div><p>Ethnic wear & home collections · A.T. Road, Tinsukia</p></div><nav class="footer-links"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div>
-      <div class="copyright"><span>© <span id="year"></span> Shri Ashirvaad. All rights reserved.</span><span>Developed by <strong>Subir Sutradhar</strong></span></div>
+      <div class="copyright"><span>© <span id="year"></span> Shri Ashirvaad. All rights reserved.</span><span>Developed by <strong><a href="https://subir.is-a.dev" target="_blank" rel="noopener noreferrer" aria-label="Visit Subir Sutradhar portfolio">Subir Sutradhar ↗</a></strong></span></div>
     </div>
   </footer>
 
